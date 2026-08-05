@@ -1,11 +1,9 @@
 extends Control
 
 const heart_full = preload("res://Textures/ui/heart.png")
-const heart_half = preload("res://Textures/ui/heart_half.png")
 const heart_background = preload("res://Textures/ui/heart_background.png")
-var hearts = []
 var last_health = 20
-onready var player = $"../../Map/Player"
+onready var player = $"../../Player"
 onready var player_health = player.player_health
 
 func _ready():
